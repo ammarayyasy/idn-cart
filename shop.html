@@ -6,14 +6,13 @@
     <title>IDN Shop</title>
     <link rel="stylesheet" href="src/style.css" />
 
-    <!-- font aweesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.0.1/css/all.css" />
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-thin.css" />
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-solid.css" />
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-regular.css" />
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-light.css" />
+  
   </head>
   <body>
     <!-- header -->
@@ -109,7 +108,7 @@
         </div>
         <!-- all categories end -->
         <!-- nav links -->
-        <div class="flex items-center justify-between flex-grow pl-12">
+        <div class="flex items-center justify-between grow pl-12">
           <div class="flex space-x-6">
             <a class="text-gray-300 hover:text-white" href="index.html">Home</a>
             <a class="text-gray-300 hover:text-white" href="shop.html">Shop</a>
@@ -206,12 +205,392 @@
             </div>
           </div>
           <!-- brands filter end -->
+          <!-- prize filter -->
+          <div class="py-5">
+            <h3 class="uppercase text-xl text-gray-800 mb-3">price</h3>
+            <div class="mt-4 flex items-center gap-4">
+              <input class="w-full px-3 py-1 border-gray-300 focus:border-primary focus:ring-0 text-gray-800 rounded-sm shadow text-sm" type="number" placeholder="min">
+              <span class="text-gray-500">-</span>
+              <input class="w-full px-3 py-1 border-gray-300 focus:border-primary focus:ring-0 text-gray-800 rounded-sm shadow text-sm" type="number" placeholder="max">
+            </div>
+          </div>
+          <!-- prize filter end -->
+          <!-- size filter -->
+          <div class="py-5">
+            <h3 class="uppercase text-xl text-gray-800 mb-3">size</h3>
+            <div class="mt-4 flex items-center gap-2">
+              <!-- single size -->
+              <div class="size-selector">
+                <input class="hidden" type="radio" name="size" id="xs">
+                <label class="border border-gray-200 w-6 h-6 text-xs rounded-sm flex justify-center items-center cursor-pointer uppercase" for="xs">xs</label>
+              </div>
+              <!-- single size end -->
+              <!-- single size -->
+              <div class="size-selector">
+                <input class="hidden" type="radio" name="size" id="s">
+                <label class="border border-gray-200 w-6 h-6 text-xs rounded-sm flex justify-center items-center cursor-pointer uppercase" for="s">s</label>
+              </div>
+              <!-- single size end -->
+              <!-- single size -->
+              <div class="size-selector">
+                <input class="hidden" type="radio" name="size" id="m">
+                <label class="border border-gray-200 w-6 h-6 text-xs rounded-sm flex justify-center items-center cursor-pointer uppercase" for="m">m</label>
+              </div>
+              <!-- single size end -->
+              <!-- single size -->
+              <div class="size-selector">
+                <input class="hidden" type="radio" name="size" id="lg">
+                <label class="border border-gray-200 w-6 h-6 text-xs rounded-sm flex justify-center items-center cursor-pointer uppercase" for="lg">lg</label>
+              </div>
+              <!-- single size end -->
+              <!-- single size -->
+              <div class="size-selector">
+                <input class="hidden" type="radio" name="size" id="xl">
+                <label class="border border-gray-200 w-6 h-6 text-xs rounded-sm flex justify-center items-center cursor-pointer uppercase" for="xl">xl</label>
+              </div>
+              <!-- single size end -->
+            </div>
+          </div>
+          <!-- size filter end -->
+          <!-- color filter -->
+          <div class="py-5">
+            <h3 class="uppercase text-xl text-gray-800 mb-3">color</h3>
+            <div class="mt-4 flex items-center gap-2">
+              <!-- single color -->
+              <div class="color-selector">
+                <input type="radio" name="color" id="red" class="hidden">
+                <label for="red" class="border border-gray-200 w-5 h-5 block bg-primary rounded-sm shadow-sm cursor-pointer"></label>
+              </div>
+              <!-- single color end -->
+              <!-- single color -->
+              <div class="color-selector">
+                <input type="radio" name="color" id="black" class="hidden">
+                <label for="black" class="border border-gray-200 w-5 h-5 block bg-black rounded-sm shadow-sm cursor-pointer"></label>
+              </div>
+              <!-- single color end -->
+              <!-- single color -->
+              <div class="color-selector">
+                <input type="radio" name="color" id="white" class="hidden">
+                <label for="white" class="border border-gray-200 w-5 h-5 block bg-white rounded-sm shadow-sm cursor-pointer"></label>
+              </div>
+              <!-- single color end -->
+              <!-- single color -->
+              <div class="color-selector">
+                <input type="radio" name="color" id="cyan" class="hidden">
+                <label for="cyan" class="border border-gray-200 w-5 h-5 block bg-cyan-400 rounded-sm shadow-sm cursor-pointer"></label>
+              </div>
+              <!-- single color end -->
+              <!-- single color -->
+              <div class="color-selector">
+                <input type="radio" name="color" id="yellow" class="hidden">
+                <label for="yellow" class="border border-gray-200 w-5 h-5 block bg-yellow-300 rounded-sm shadow-sm cursor-pointer"></label>
+              </div>
+              <!-- single color end -->
+            </div>
+          </div>
+          <!-- color filter end -->
+           
         </div>
       </div>
       <!-- sidebar end -->
       <!-- product -->
-      <div class="col-span-3 bg-blue-500 h-500">
+      <div class="col-span-3">
+        <!-- sorting -->
+        <div class="flex items-center mb-4">
+          <select name="" id="" class="w-44 text-sm rounded-sm px-4 py-3 text-gray-800 focus:ring-primary focus:border-primary shadow-sm">
+            <option value="">Default Sorting</option>
+            <option value="">Price low-hight</option>
+            <option value="">Price hight-low</option>
+            <option value="">Latest product</option>
+          </select>
 
+          <div class="ml-auto flex gap-2">
+            <a class="border border-gray-300 rounded flex justify-center items-center w-10 h-10 bg-primary text-white" href="">
+              <i class="fa-solid fa-grid"></i>
+            </a>
+            <a class="border border-gray-300 rounded text-gray-600 flex justify-center items-center w-10 h-10" href="">
+              <i class="fa-solid fa-list"></i>
+            </a>
+          </div>
+        </div>
+        <!-- sorting end -->
+        <!-- product wrapper -->
+        <div class="grid grid-cols-3 gap-6 items-start">
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product1.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">cool sofa</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 150.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 200.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-regular fa-star"></i></i></span>
+                  <span><i class="fa-regular fa-star"></i></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(146)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product2.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">couple sofa</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 650.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 999.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-regular fa-star"></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(754)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product3.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">spring bed</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 346.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 667.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(76)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product1.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">cool sofa</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 150.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 200.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-regular fa-star"></i></i></span>
+                  <span><i class="fa-regular fa-star"></i></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(146)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product2.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">couple sofa</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 650.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 999.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-regular fa-star"></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(754)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product3.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">spring bed</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 346.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 667.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(76)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+          <!-- single product -->
+          <div class="shadow-md rounded-md overflow-hidden bg-white group">
+            <!-- product image -->
+            <div class="relative">
+              <img class="w-full" src="public/images/products/product12.jpg" alt="" />
+              <div class="absolute inset-0 flex justify-center items-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-9 h-9 bg-primary text-white flex justify-center items-center rounded-full hover:bg-gray-800" href="">
+                  <i class="fa-regular fa-heart"></i>
+                </a>
+              </div>
+            </div>
+            <!-- product image end -->
+            <!-- product content -->
+            <div class="px-4 pt-4 pb-3">
+              <a href="">
+                <h4 class="uppercase font-medium text-xl text-gray-800 hover:text-primary">mini table</h4>
+              </a>
+              <div class="mt-2 flex items-baseline space-x-2 mb-1 font-roboto">
+                <p class="text-xl text-primary font-semibold">Rp 150.000</p>
+                <p class="text-sm text-gray-400 line-through">Rp 200.000</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="flex text-yellow-400 text-sm gap-1">
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-solid fa-star"></i></span>
+                  <span><i class="fa-regular fa-star"></i></i></span>
+                </div>
+                <div class="text-gray-300 text-xs">(1045)</div>
+              </div>
+            </div>
+            <a class="bg-primary w-full block py-1 text-center text-white hover:bg-transparent hover:text-primary border border-primary rounded-b-md transform duration-100" href="">Add to cart</a>
+            <!-- product content end -->
+          </div>
+          <!-- single product end -->
+        </div>
+        <!-- product wrapper end -->
       </div>
       <!-- product end -->
     </div>
